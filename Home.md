@@ -1,7 +1,7 @@
 Welcome to the randomForestSRC wiki!
 
 
-[[test|internal-ref]]
+[text](#testref)
 
 
 
@@ -36,4 +36,4 @@ Welcome to the randomForestSRC wiki!
 
 
 
-test -internal-ref
+<a name="testref"></a>
